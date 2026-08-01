@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Timi Lindblom</h1>
 <h3 align="center">I’m a passionate developer exploring a variety of interesting projects</h3>
 
-- 🔭 I’m currently working on **TimiLindblom.com**
+- 🔭 I’m currently working on **System Prompt Analysis**
 
 - 🌱 I’m currently learning **Neural Networks and web development**
 
